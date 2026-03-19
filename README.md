@@ -1,2 +1,3 @@
-# next-video-platform-bvey
-A video hosting platform for modern development workflows
+# Next Video Platform Bvey
+
+A video hosting platform for modern development workflows.
